@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ThingDefs>
+
+	<!--
+		Shared base for every building added by this mod.
+		Alpha 4 uses Name + ParentName for inheritance (no <abstract> chains like modern RimWorld).
+	-->
+	<ThingDef Name="LN_BuildingBase" Abstract="True">
+		<category>Building</category>
+		<soundBulletHit>BulletImpactMetal</soundBulletHit>
+		<selectable>true</selectable>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<surfaceNeeded>Light</surfaceNeeded>
+		<constructionEffect>ConstructWood</constructionEffect>
+		<repairEffect>Repair</repairEffect>
+	</ThingDef>
+
+
+	<!-- Demo building: a 1x1 decorative banner. -->
+	<ThingDef ParentName="LN_BuildingBase">
+		<defName>LN_StudioBanner</defName>
+		<eType>BuildingComplex</eType>
+		<label>Studio banner</label>
+		<thingClass>Building</thingClass>
+		<texturePath>Things/Building/LN_StudioBanner</texturePath>
+		<altitudeLayer>Waist</altitudeLayer>
+		<overdraw>false</overdraw>
+		<useStandardHealth>true</useStandardHealth>
+		<maxHealth>100</maxHealth>
+		<flammability>1.0</flammability>
+		<description>A hand-stitched banner bearing the Latte Night Studio mark. A small, cosy decoration that makes any room feel a little more like home.</description>
+		<size>(1,1)</size>
+		<workToBuild>80</workToBuild>
+		<costList>
+			<li>
+				<thingDef>WoodPlank</thingDef>
+				<count>25</count>
+			</li>
+		</costList>
+		<passability>Impassable</passability>
+		<castEdgeShadows>true</castEdgeShadows>
+		<staticSunShadowHeight>0.30</staticSunShadowHeight>
+		<researchPrerequisite>LN_StudioCraftsmanship</researchPrerequisite>
+		<designationCategory>Decoration</designationCategory>
+		<rotatable>false</rotatable>
+		<beauty>NiceTiny</beauty>
+	</ThingDef>
+
+</ThingDefs>

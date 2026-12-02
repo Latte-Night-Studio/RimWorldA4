@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Research>
+
+	<!-- Demo research that unlocks the studio banner. -->
+	<ResearchProjectDef>
+		<defName>LN_StudioCraftsmanship</defName>
+		<label>Studio craftsmanship</label>
+		<description>Colonists learn to stitch, dye and hang decorative cloth. Unlocks the studio banner.</description>
+		<totalCost>15000</totalCost>
+		<prerequisites></prerequisites>
+	</ResearchProjectDef>
+
+</Research>

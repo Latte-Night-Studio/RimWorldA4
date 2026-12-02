@@ -1,0 +1,22 @@
+# Build output
+dist/
+*.zip
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# .NET
+bin/
+obj/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Game logs
+Output_log.txt
+Player.log

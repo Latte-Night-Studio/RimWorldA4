@@ -1,0 +1,139 @@
+# Generates the placeholder textures used by the demo content.
+# Requires Windows PowerShell 5.1+ (System.Drawing).
+
+$ErrorActionPreference = "Stop"
+Add-Type -AssemblyName System.Drawing
+
+$Root = Split-Path -Parent $PSScriptRoot
+$TexDir = Join-Path $Root "Textures\Things\Building"
+$AboutDir = Join-Path $Root "About"
+New-Item -ItemType Directory -Path $TexDir -Force | Out-Null
+New-Item -ItemType Directory -Path $AboutDir -Force | Out-Null
+
+function New-Brush([string]$hex) {
+    return [System.Drawing.SolidBrush]::new([System.Drawing.ColorTranslator]::FromHtml($hex))
+}
+
+function New-Pen([string]$hex, [single]$width) {
+    return [System.Drawing.Pen]::new([System.Drawing.ColorTranslator]::FromHtml($hex), $width)
+}
+
+# ---------------------------------------------------------------- banner ----
+$bannerPath = Join-Path $TexDir "LN_StudioBanner.png"
+$bmp = [System.Drawing.Bitmap]::new(128, 128)
+$g = [System.Drawing.Graphics]::FromImage($bmp)
+$g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$g.Clear([System.Drawing.Color]::Transparent)
+
+$dark       = New-Brush "#2B2118"
+$wood       = New-Brush "#6B4A2F"
+$woodLight  = New-Brush "#8A6340"
+$cream      = New-Brush "#EADFC8"
+$creamShade = New-Brush "#D8C7A8"
+$gold       = New-Brush "#C9A227"
+$accent     = New-Brush "#8B5E3C"
+$shadow     = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(35, 0, 0, 0))
+
+$darkPen    = New-Pen "#2B2118" 2
+$darkThin   = New-Pen "#2B2118" 1.5
+$accentPen  = New-Pen "#8B5E3C" 3
+$steamPen   = New-Pen "#8B5E3C" 2
+
+# soft ground shadow
+$g.FillEllipse($shadow, 8, 116, 52, 10)
+
+# pole
+$g.FillRectangle($dark, 16, 8, 10, 114)
+$g.FillRectangle($wood, 18, 8, 8, 112)
+$g.FillRectangle($woodLight, 18, 8, 2, 112)
+
+# finial
+$g.FillEllipse($gold, 14, 0, 16, 16)
+$g.DrawEllipse($darkThin, 14, 0, 16, 16)
+
+# crossbar
+$g.FillRectangle($dark, 18, 13, 92, 9)
+$g.FillRectangle($wood, 20, 14, 88, 6)
+$g.FillRectangle($woodLight, 20, 14, 88, 2)
+
+# cloth
+$cloth = @(
+    [System.Drawing.PointF]::new(26, 21),
+    [System.Drawing.PointF]::new(106, 21),
+    [System.Drawing.PointF]::new(106, 88),
+    [System.Drawing.PointF]::new(94, 100),
+    [System.Drawing.PointF]::new(82, 88),
+    [System.Drawing.PointF]::new(70, 100),
+    [System.Drawing.PointF]::new(58, 88),
+    [System.Drawing.PointF]::new(46, 100),
+    [System.Drawing.PointF]::new(34, 88),
+    [System.Drawing.PointF]::new(26, 94)
+)
+$g.FillPolygon($cream, $cloth)
+$g.DrawPolygon($darkPen, $cloth)
+
+# shading + gold stripe, clipped to the cloth
+$clip = [System.Drawing.Drawing2D.GraphicsPath]::new()
+$clip.AddPolygon($cloth)
+$g.SetClip($clip)
+$g.FillRectangle($creamShade, 98, 20, 10, 70)
+$g.FillRectangle($gold, 26, 82, 80, 3)
+$g.ResetClip()
+
+# coffee cup emblem
+$cup = @(
+    [System.Drawing.PointF]::new(52, 44),
+    [System.Drawing.PointF]::new(80, 44),
+    [System.Drawing.PointF]::new(77, 70),
+    [System.Drawing.PointF]::new(55, 70)
+)
+$g.FillPolygon($accent, $cup)
+$g.DrawPolygon($darkThin, $cup)
+$g.FillEllipse($dark, 56, 42, 20, 6)
+$g.DrawArc($accentPen, 77, 48, 15, 15, -90, 180)
+
+# saucer
+$g.FillEllipse($accent, 48, 69, 36, 9)
+$g.DrawEllipse($darkThin, 48, 69, 36, 9)
+
+# steam
+$g.DrawBezier($steamPen, 60, 39, 56, 33, 64, 29, 60, 23)
+$g.DrawBezier($steamPen, 72, 39, 68, 33, 76, 29, 72, 23)
+
+$g.Dispose()
+$bmp.Save($bannerPath, [System.Drawing.Imaging.ImageFormat]::Png)
+$bmp.Dispose()
+
+# --------------------------------------------------------------- preview ----
+$previewPath = Join-Path $AboutDir "Preview.png"
+$bmp = [System.Drawing.Bitmap]::new(400, 100)
+$g = [System.Drawing.Graphics]::FromImage($bmp)
+$g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$g.TextRenderingHint = [System.Drawing.Text.TextRenderingHint]::AntiAliasGridFit
+
+$rect = [System.Drawing.Rectangle]::new(0, 0, 400, 100)
+$bg = [System.Drawing.Drawing2D.LinearGradientBrush]::new(
+    $rect,
+    [System.Drawing.ColorTranslator]::FromHtml("#2A1B12"),
+    [System.Drawing.ColorTranslator]::FromHtml("#4A2F1E"),
+    [single]0
+)
+$g.FillRectangle($bg, $rect)
+
+$icon = [System.Drawing.Image]::FromFile($bannerPath)
+$g.DrawImage($icon, [System.Drawing.Rectangle]::new(18, 14, 72, 72))
+$icon.Dispose()
+
+$titleFont = [System.Drawing.Font]::new("Segoe UI Semibold", [single]21, [System.Drawing.FontStyle]::Bold, [System.Drawing.GraphicsUnit]::Pixel)
+$subFont   = [System.Drawing.Font]::new("Segoe UI", [single]12, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)
+
+$g.DrawString("Latte Night Starter", $titleFont, $cream, [System.Drawing.PointF]::new(104, 20))
+$g.FillRectangle($gold, 106, 51, 210, 1)
+$g.DrawString("RimWorld Alpha 4 - mod foundation", $subFont, $gold, [System.Drawing.PointF]::new(106, 60))
+
+$g.Dispose()
+$bmp.Save($previewPath, [System.Drawing.Imaging.ImageFormat]::Png)
+$bmp.Dispose()
+
+Write-Host "Wrote $bannerPath"
+Write-Host "Wrote $previewPath"

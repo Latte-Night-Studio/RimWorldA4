@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Latte Night Starter</name>
+	<author>Latte Night Studio</author>
+	<url>https://github.com/Latte-Night-Studio/RimWorldA4</url>
+	<targetVersion>Alpha 4</targetVersion>
+	<description>A small, ready-to-build foundation mod for RimWorld Alpha 4 (0.4.460).
+
+Includes a working decorative building, a research project, a placeholder texture, language injection and packaging scripts. Use it as a starting point for your own Alpha 4 mod.</description>
+</ModMetaData>
