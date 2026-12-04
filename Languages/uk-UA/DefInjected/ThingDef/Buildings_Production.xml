@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/ThingDefs/Buildings_Production.xml -->
+  <NutrientPasteDispenser.label>Дозатор поживної пасти</NutrientPasteDispenser.label>
+  <NutrientPasteDispenser.description>Синтезує поживну пасту з органічної сировини.</NutrientPasteDispenser.description>
+  <Hopper.label>Бункер</Hopper.label>
+  <Hopper.description>Зберігає ресурси для використання машинами, як-от дозатори поживної пасти.</Hopper.description>
+  <TableSawmillHand.label>Ручна лісопилка</TableSawmillHand.label>
+  <TableSawmillHand.description>Невелика лісопилка на м’язовій тязі для розпилювання колод на дошки.</TableSawmillHand.description>
+  <TableSawmillElectric.label>Електрична лісопилка</TableSawmillElectric.label>
+  <TableSawmillElectric.description>Невелика лісопилка з електричним приводом для розпилювання колод на дошки.</TableSawmillElectric.description>
+  <TableButcher.label>Стіл для оброблення туш</TableButcher.label>
+  <TableButcher.description>Важкий стіл для оброблення туш загиблих істот на шматки сирого м’яса.</TableButcher.description>
+  <TableMachining.label>Металообробний стіл</TableMachining.label>
+  <TableMachining.description>Стіл та інструменти для складання й розбирання машинних компонентів.</TableMachining.description>
+  <CookStove.label>Кухонна плита</CookStove.label>
+  <CookStove.description>Проста плита з робочою поверхнею для приготування страв із простих інгредієнтів.</CookStove.description>
+  <TableStonecutter.label>Стіл каменяра</TableStonecutter.label>
+  <TableStonecutter.description>Робочий стіл, оснащений для розрізання грубого каменю на придатні блоки.</TableStonecutter.description>
+  <SlagRefinery.label>Шлакопереробний завод</SlagRefinery.label>
+  <SlagRefinery.description>Видобуває придатний метал зі шлакових уламків. Споживає багато енергії.</SlagRefinery.description>
+  <Crematorium.label>Крематорій</Crematorium.label>
+  <Crematorium.description>Кремує трупи.</Crematorium.description>
+  <HydroponicsBasin.label>Гідропонна ванна</HydroponicsBasin.label>
+  <HydroponicsBasin.description>Для вирощування їжі. Гідропонні ванни швидко вирощують кілька рослин.</HydroponicsBasin.description>
+  <SunLamp.label>Сонячна лампа</SunLamp.label>
+  <SunLamp.description>Освітлює ділянку досить яскраво для вирощування культур.</SunLamp.description>
+</LanguageData>

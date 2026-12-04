@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<CallOnRadio>Викликати {0}</CallOnRadio>
+	<CannotUseSolarFlare>Неможливо використати (сонячний спалах)</CannotUseSolarFlare>
+	<CannotUseNoPower>Неможливо використати (немає енергії)</CannotUseNoPower>
+	<CannotUseNoPath>Неможливо використати (немає шляху)</CannotUseNoPath>
+	
+  <FireAt>Стріляти по {0}</FireAt>
+
+  <OutOfRange>поза межами досяжності</OutOfRange>
+  <CannotHitTarget>не може влучити в ціль</CannotHitTarget>
+  <CannotFight>{0} не може битися</CannotFight>
+
+  
+  
+  <MeleeAttack>Атакувати в ближньому бою {0}</MeleeAttack>
+  <MeleeAttackToDeath>Атакувати в ближньому бою {0} до смерті</MeleeAttackToDeath>
+  <NoPath>немає шляху</NoPath>
+
+	<ForbiddenLower>заборонено</ForbiddenLower>
+	<SociallyImproperLower>соціально неприйнятно</SociallyImproperLower>
+	<BurningLower>горить</BurningLower>
+	<NoEmptyPlaceLower>немає вільного місця, налаштованого для зберігання</NoEmptyPlaceLower>
+	<AlreadyFilledLower>уже достатньо заповнено</AlreadyFilledLower>
+	
+	
+  <CannotGoNoPath>Неможливо пройти сюди (немає шляху)</CannotGoNoPath>
+  <GoHere>Іти сюди</GoHere>
+  
+  <Arrest>Заарештувати {0}</Arrest>
+  <CannotArrest>Неможливо заарештувати</CannotArrest>
+
+  <Capture>Захопити {0}</Capture>
+  <CannotCapture>Неможливо захопити</CannotCapture>
+
+  <Rescue>Урятувати {0}</Rescue>
+  <CannotRescue>Неможливо врятувати</CannotRescue>
+
+  <NoPrisonerBed>Немає доступного закритого ліжка, позначеного для в’язнів.</NoPrisonerBed>
+  <NoNonPrisonerBed>Немає доступного придатного ліжка, не призначеного для в’язнів.</NoNonPrisonerBed>
+  <Reserved>Зарезервовано кимось іншим.</Reserved>
+  <ReservedBy>Зарезервовано: {0}.</ReservedBy>
+  <IsReservedBy>{0} зарезервовано ({1}).</IsReservedBy>
+
+
+  <Equip>Екіпірувати {0}</Equip>
+  <CannotEquip>Неможливо екіпірувати {0}</CannotEquip>
+
+  <Deposit>Покласти {0} у {1}</Deposit>
+  <CannotDeposit>Неможливо покласти {0} у {1}</CannotDeposit>
+
+  <Drop>Викинути {0}</Drop>
+
+  <!-- e.g. Cannot VERB OBJECT, Cannot repair wall, Cannot haul metal, etc.-->
+  <CannotGenericWork>Неможливо {0} {1}</CannotGenericWork>
+
+  <!-- e.g. Already GERUND OBJECt, Already repairing wall, already hauling metal, etc-->
+  <CannotGenericAlreadyAm>Уже {0} {1}</CannotGenericAlreadyAm>
+
+  <CannotPrioritizeIsNotA>Неможливо надати пріоритет ({0} не є {1})</CannotPrioritizeIsNotA>
+
+  <CannotPrioritizeResearch>Неможливо надати пріоритет (дослідження — довготривале завдання)</CannotPrioritizeResearch>
+
+  <CannotPrioritizeForbidden>Неможливо надати пріоритет ({0} заборонено)</CannotPrioritizeForbidden>
+
+  <!-- e.g. Prioritize GERUND OBJECT, Prioritize repairing wall, prioritize hauling metal, etc-->
+  <PrioritizeGeneric>Надати пріоритет: {0} {1}</PrioritizeGeneric>
+  
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/RecipeDefs/Recipes_Cremation.xml -->
+  <CremateCorpse.label>Кремувати труп</CremateCorpse.label>
+  <CremateCorpse.description>Кремує труп, повністю його знищуючи.</CremateCorpse.description>
+  <CremateCorpse.jobString>Кремація.</CremateCorpse.jobString>
+</LanguageData>

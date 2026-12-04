@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<CommandForbiddenDesc>Заборонено — колоністи не взаємодіятимуть із цим.</CommandForbiddenDesc>
+	<CommandNotForbiddenDesc>Не заборонено — колоністи можуть взаємодіяти з цим.</CommandNotForbiddenDesc>
+
+  <CommandTogglePowerDesc>Увімкнути або вимкнути живлення.</CommandTogglePowerDesc>
+  <CommandTogglePowerLabel>Перемкнути живлення</CommandTogglePowerLabel>
+
+  <CommandGatherSpotToggleLabel>Місце збору</CommandGatherSpotToggleLabel>
+  <CommandGatherSpotToggleDescActive>Активно — колоністи збиратимуться навколо цього об’єкта.</CommandGatherSpotToggleDescActive>
+  <CommandGatherSpotToggleDescInactive>Неактивно — колоністи не збиратимуться навколо цього об’єкта.</CommandGatherSpotToggleDescInactive>
+  
+  
+  
+  <CommandDraftLabel>Мобілізувати</CommandDraftLabel>
+  <CommandUndraftLabel>Демобілізувати</CommandUndraftLabel>
+  <CommandToggleDraftDesc>Перемкнути бойову мобілізацію.\n\nМобілізовані виконують накази й воюють. Вони не працюють, не їдять і не відпочивають.</CommandToggleDraftDesc>
+  <IsIncapped>{0} не може діяти.</IsIncapped>
+
+  <CommandCancelConstructionLabel>Скасувати</CommandCancelConstructionLabel>
+  <CommandCancelConstructionDesc>Скасувати це будівництво.</CommandCancelConstructionDesc>
+
+  <CommandBedSetForPrisonersLabel>Призначити для в’язнів</CommandBedSetForPrisonersLabel>
+  <CommandBedSetForPrisonersDesc> Призначити ліжка в цій кімнаті для в’язнів.</CommandBedSetForPrisonersDesc>
+  <CommandBedSetForColonistsLabel>Призначити для колоністів</CommandBedSetForColonistsLabel>
+  <CommandBedSetForColonistsDesc> Призначити ліжка в цій кімнаті для колоністів.</CommandBedSetForColonistsDesc>
+  <TurningOnPrisonerBedWarning>Увімкнення режиму для в’язнів впливає на всю кімнату (адже в’язні й колоністи не можуть спати в одній кімнаті).\n\nЦі люди втратять свої ліжка:</TurningOnPrisonerBedWarning>
+  <TurningOffPrisonerBedWarning>Вимкнення режиму для в’язнів впливає на всю кімнату (адже в’язні й колоністи не можуть спати в одній кімнаті).\n\nЦі люди втратять свої ліжка:</TurningOffPrisonerBedWarning>
+  <AreYouSure>Ви впевнені, що хочете це зробити?</AreYouSure>
+
+  
+  
+  <CommandDetonateDesc>Почати відлік до вибуху.</CommandDetonateDesc>
+  <CommandDetonateLabel>Підірвати</CommandDetonateLabel>
+
+  <CommandRenameZoneDesc>Перейменувати цю зону.</CommandRenameZoneDesc>
+  <CommandRenameZoneLabel>Перейменувати</CommandRenameZoneLabel>
+
+  <CommandHideZoneDesc>Сховати або показати цю зону.</CommandHideZoneDesc>
+  <CommandHideZoneLabel>Сховати</CommandHideZoneLabel>
+  <CommandUnhideZoneLabel>Показати</CommandUnhideZoneLabel>
+
+  <CommandDeleteZoneDesc>Видалити цю зону.</CommandDeleteZoneDesc>
+  <CommandDeleteZoneLabel>Видалити</CommandDeleteZoneLabel>
+  
+  
+</LanguageData>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/ThingDefs/Buildings_Furniture.xml -->
+  <SleepingSpot.label>Місце для сну</SleepingSpot.label>
+  <SleepingSpot.description>Позначає місце на землі, де мають спати люди. Незручно. Ефективність відпочинку: 8/10.</SleepingSpot.description>
+  <Bed.label>Ліжко</Bed.label>
+  <Bed.description>Затишний матрац і простирадла на каркасі для відпочинку. Ефективність відпочинку: 10/10.</Bed.description>
+  <Chair_Metal.label>Металевий стілець</Chair_Metal.label>
+  <Chair_Metal.description>Тут сидять люди.</Chair_Metal.description>
+  <TableShort_Metal.label>Металевий стіл (короткий)</TableShort_Metal.label>
+  <TableShort_Metal.description>Люди їдять за столами, коли стільці стоять навпроти них.</TableShort_Metal.description>
+  <TableLong_Metal.label>Металевий стіл (довгий)</TableLong_Metal.label>
+  <TableLong_Metal.description>Люди їдять за столами, коли стільці стоять навпроти них.</TableLong_Metal.description>
+  <TableShort_Wood.label>Дерев’яний стіл (короткий)</TableShort_Wood.label>
+  <TableShort_Wood.description>Люди їдять за столами, коли стільці стоять навпроти них.</TableShort_Wood.description>
+  <TableLong_Wood.label>Дерев’яний стіл (довгий)</TableLong_Wood.label>
+  <TableLong_Wood.description>Люди їдять за столами, коли стільці стоять навпроти них.</TableLong_Wood.description>
+  <StandingLamp.label>Торшер</StandingLamp.label>
+  <StandingLamp.description>Торшер, що освітлює ділянку.</StandingLamp.description>
+  <StandingLamp_Red.label>Торшер (червоний)</StandingLamp_Red.label>
+  <StandingLamp_Red.description>Торшер, що освітлює ділянку червоним світлом.</StandingLamp_Red.description>
+  <StandingLamp_Green.label>Торшер (зелений)</StandingLamp_Green.label>
+  <StandingLamp_Green.description>Торшер, що освітлює ділянку зеленим світлом.</StandingLamp_Green.description>
+  <StandingLamp_Blue.label>Торшер (синій)</StandingLamp_Blue.label>
+  <StandingLamp_Blue.description>Торшер, що освітлює ділянку синім світлом.</StandingLamp_Blue.description>
+  <EquipmentRack.label>Стійка для спорядження</EquipmentRack.label>
+  <EquipmentRack.description>Носії приносять сюди спорядження для зберігання.</EquipmentRack.description>
+</LanguageData>

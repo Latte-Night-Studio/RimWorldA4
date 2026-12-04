@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/ThingDefs/Buildings_Misc.xml -->
+  <OrbitalTradeBeacon.label>Орбітальний торговий маяк</OrbitalTradeBeacon.label>
+  <OrbitalTradeBeacon.description>Потрібен для орбітальної торгівлі. Продавати можна лише товари, що лежать поблизу орбітального торгового маяка і не під дахом. Орбітальні торговці також скидатимуть товари поблизу нього.</OrbitalTradeBeacon.description>
+  <ResearchBench.label>Дослідницький стіл</ResearchBench.label>
+  <ResearchBench.description>Дослідники працюють тут, щоб робити нові відкриття.</ResearchBench.description>
+  <CommsConsole.label>Консоль зв’язку</CommsConsole.label>
+  <CommsConsole.description>Зв’язуйтеся тут із кораблями поблизу для перемовин і торгівлі.</CommsConsole.description>
+  <Grave.label>Могила</Grave.label>
+  <Grave.description>Ховайте померлих у могилах, щоб дати їм гідне останнє пристановище.</Grave.description>
+  <FertilizerPump.label>Насос добрива</FertilizerPump.label>
+  <FertilizerPump.description>Повільно розширює навколо себе ділянку родючого ґрунту.</FertilizerPump.description>
+</LanguageData>

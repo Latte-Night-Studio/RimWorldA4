@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<ClickToJumpToProblem>Натисніть, щоб перейти до проблеми</ClickToJumpToProblem>
+
+  <EquipStartingEquipment>Заберіть своє спорядження</EquipStartingEquipment>
+  <EquipStartingEquipmentDesc>Ви приземлилися зі зброєю. Заберіть її з місця приземлення.\n\nЩоб спорядити предмет, виберіть колоніста й клацніть правою кнопкою миші на потрібному предметі.</EquipStartingEquipmentDesc>
+  
+  <MentalBreakSoon>Скоро нервовий зрив</MentalBreakSoon>
+  <MentalBreakSoonDesc>Ці колоністи наближаються до нервового зриву:\n\n{0}\nНевдовзі подбайте про їхній душевний стан, інакше станеться лихо.</MentalBreakSoonDesc>
+
+  <MentalBreakImminent>Нервовий зрив неминучий</MentalBreakImminent>
+  <MentalBreakImminentDesc>Ці колоністи перебувають у критичному стресі й можуть зірватися будь-якої миті:\n\n{0}</MentalBreakImminentDesc>
+
+  <ColonistNeedsRescue>Колоніст потребує порятунку</ColonistNeedsRescue>
+  <ColonistsNeedRescue>Колоністи потребують порятунку</ColonistsNeedRescue>
+  <ColonistsNeedRescueDesc>  Ці колоністи знерухомлені на землі:\n\n{0}\nНадішліть іншого колоніста, щоб урятувати їх і віднести до ліжка.\n\n(Щоб урятувати, виберіть іншого колоніста, клацніть правою кнопкою на постраждалому й виберіть «Урятувати».)</ColonistsNeedRescueDesc>
+
+  <BuildARoom>Збудуйте кімнату</BuildARoom>
+  <BuildARoomDesc>У вас немає жодної кімнати.\n\nЗведіть чотири стіни й двері, щоб створити кімнату.\n\nСкористайтеся меню «Архітектор» у нижньому лівому куті екрана, щоб позначити місця для будівництва. Щойно ви щось позначите, колоністи збудують це, коли матимуть час.</BuildARoomDesc>
+
+  <NeedGrowingZone>Потрібна зона вирощування</NeedGrowingZone>
+  <NeedGrowingZoneDesc>У вас немає зон вирощування.\n\nРозмістіть зону вирощування на родючому ґрунті через меню «Архітектор».</NeedGrowingZoneDesc>
+
+  <NeedDefenses>Потрібна оборона</NeedDefenses>
+  <NeedDefensesDesc>Ви вже тут деякий час, і вас, імовірно, помітили. Скоро почнуться піратські набіги.\n\nВам варто підготувати оборону.\n\nЗбудуйте кілька турелей.</NeedDefensesDesc>
+
+  <NeedDoctor>Потрібен лікар</NeedDoctor>
+  <NeedDoctorDesc>Ці пацієнти знерухомлені в ліжках і голодні. їх треба нагодувати, але жодного здорового колоніста не призначено на роботу «Лікар».\n\n{0}\nПризначте здорового колоніста на роботу «Лікар».</NeedDoctorDesc>
+
+  <NeedMiner>Потрібен гірник</NeedMiner>
+  <NeedMinerDesc>Ви позначили скелі для видобутку, але жоден колоніст не має роботи «Видобуток».\n\nПризначте колоністу роботу «Видобуток».</NeedMinerDesc>
+
+  <NeedWarden>Потрібен наглядач</NeedWarden>
+  <NeedWardenDesc>У вас є в’язень, але жоден колоніст не має роботи «Наглядач».\n\nПризначте колоністу роботу «Наглядач».</NeedWardenDesc>
+
+  <LowFood>Мало їжі</LowFood>
+  <LowFoodDesc>У сховищі є їжа загальною поживністю {0}. Це небезпечно мало.\n\nВирощуйте їжу, купуйте її, знаходьте або добувайте полюванням.</LowFoodDesc>
+
+  <NeedColonistBeds>Потрібні ліжка для колоністів</NeedColonistBeds>
+  <NeedColonistBedsDesc>Колоністів більше, ніж ліжок для них. Комусь не вистачить місця для сну.\n\nАбо зробіть більше ліжок, або змініть ліжко для в’язнів на ліжко для колоністів.</NeedColonistBedsDesc>
+
+  <Starvation>Голод</Starvation>
+  <StarvationDesc>Ці колоністи голодують:\n\n{0}\nДайте їм їжі. Вам знадобиться джерело їжі, як-от дозатор поживної пасти, і запас сирої їжі для нього. Також переконайтеся, що вони не мобілізовані.</StarvationDesc>
+
+  <Exhaustion>Виснаження</Exhaustion>
+  <ExhaustionDesc>Ці колоністи виснажені й потребують відпочинку:\n\n{0}\nДайте їм відпочити. Їм знадобиться ліжко, призначене для колоністів. Також переконайтеся, що вони не мобілізовані.</ExhaustionDesc>
+
+  <NeedFoodHopper>Потрібен бункер для їжі</NeedFoodHopper>
+  <NeedFoodHopperDesc>У вас є дозатор поживної пасти, але поруч немає бункера.\n\nЩоб працювати, дозатор має брати сиру їжу із сусіднього бункера.\n\nЗбудуйте бункер поруч із дозатором.</NeedFoodHopperDesc>
+
+  <BuildingNeedsPower>Будівля потребує енергії</BuildingNeedsPower>
+  <BuildingsNeedPower>Будівлі потребують енергії</BuildingsNeedPower>
+  <BuildingsNeedPowerDesc>Ці будівлі, що споживають енергію, повністю від’єднані від усіх можливих джерел живлення:\n\n{0}\nПід’єднайте їх до генератора або акумулятора.</BuildingsNeedPowerDesc>
+  <AndMore>і ще</AndMore>
+  
+  <NeedMealSource>Потрібне джерело страв</NeedMealSource>
+  <NeedMealSourceDesc>У вас немає способу готувати їстівні страви.\n\nЗбудуйте дозатор поживної пасти або плиту.\n\n(Його не можна ставити у в’язничній камері, інакше колоністи не зможуть ним користуватися.)</NeedMealSourceDesc>
+
+  <NeedHomeRegion>Потрібен домашній регіон</NeedHomeRegion>
+  <NeedHomeRegionDesc>Вам потрібно визначити «Домашній регіон», де ваші колоністи прибиратимуть, гаситимуть пожежі й ремонтуватимуть речі.\n\nВизначте домашній регіон у розділі «Зони» меню «Архітектор».</NeedHomeRegionDesc>
+
+  <NeedBatteries>Потрібні акумулятори</NeedBatteries>
+  <NeedBatteriesDesc>У вас є лише сонячні генератори й жодного акумулятора. Це означає, що з настанням темряви енергія зникатиме.\n\nЗбудуйте один-два акумулятори, щоб пережити ніч.</NeedBatteriesDesc>
+
+  <NoTradingCapacity>Немає можливості торгувати</NoTradingCapacity>
+  <NoTradingCapacityDesc>Ви не маєте способу торгувати з кораблями, що пролітають повз.\n\nЗбудуйте консоль зв’язку.</NoTradingCapacityDesc>
+
+  <NeedResearchProject>Потрібен проєкт дослідження</NeedResearchProject>
+  <NeedResearchProjectDesc>У вас є обладнання для досліджень, але не обрано проєкт.\n\nВідкрийте меню досліджень і виберіть проєкт.</NeedResearchProjectDesc>
+
+  <NeedDump>Потрібне звалище</NeedDump>
+  <NeedDumpDesc>У вас є уламки, які колоністи хочуть віднести, але їм нікуди їх подіти.\n\nПозначте склад і налаштуйте його параметри зберігання, щоб він приймав уламки.</NeedDumpDesc>
+
+  <NeedGrave>Потрібна могила</NeedGrave>
+  <NeedGraveDesc>На землі лежить тіло, і колоністам нікуди його віднести.\n\nЗбудуйте могилу або звалище й налаштуйте їхні параметри зберігання.</NeedGraveDesc>
+
+  <ColonistsIdle>{0} колоністів байдикують</ColonistsIdle>
+  <ColonistsIdleDesc>Ці колоністи вештаються без діла:\n\n{0}\nВарто знайти їм якусь корисну роботу.</ColonistsIdleDesc>
+  
+  <TableNeedsChairs>Стіл потребує стільців</TableNeedsChairs>
+  <TableNeedsChairsDesc>У вас є стіл, але поруч немає стільців. Столи марні, якщо за ними нікому сидіти.</TableNeedsChairsDesc>
+  
+  
+  
+</LanguageData>

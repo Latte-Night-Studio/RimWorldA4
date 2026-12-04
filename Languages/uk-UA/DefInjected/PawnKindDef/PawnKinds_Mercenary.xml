@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/PawnKindDefs/PawnKinds_Mercenary.xml -->
+  <Mercenary.label>Найманець</Mercenary.label>
+  <MercenarySniper.label>Найманець-снайпер</MercenarySniper.label>
+  <Grenadier.label>Гренадер</Grenadier.label>
+</LanguageData>

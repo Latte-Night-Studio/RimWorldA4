@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LN_StudioBanner.label>Банер студії</LN_StudioBanner.label>
+  <LN_StudioBanner.description>Вручну зшитий банер із емблемою Latte Night Studio. Маленька затишна прикраса, яка робить будь-яку кімнату трохи більше схожою на домівку.</LN_StudioBanner.description>
+  <LN_RoyalBed.label>Королівське ліжко</LN_RoyalBed.label>
+  <LN_RoyalBed.description>Розкішне ліжко, гідне високонароджених.</LN_RoyalBed.description>
+  <LN_BlastingCharge.label>Підривний заряд</LN_BlastingCharge.label>
+  <LN_BlastingCharge.description>Підривається за командою. Вибух достатньо потужний, щоб перетворити камінь на уламки.</LN_BlastingCharge.description>
+</LanguageData>

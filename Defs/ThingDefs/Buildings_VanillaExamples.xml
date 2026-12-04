@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ThingDefs>
+
+	<!--
+		Vanilla Alpha 4 examples, ported into this mod with LN_ prefixes so they
+		can coexist with the originals.
+
+		Sources (shipped with Alpha 4):
+		  Mods/RoyalBed/Defs/ThingDefs/TestModBuildings.xml
+		  Mods/BlastingCharges/Defs/ThingDefs/BlastingCharges.xml
+	-->
+
+
+	<!-- Royal bed: a 2x2 luxury bed from the RoyalBed example. -->
+	<ThingDef ParentName="LN_BuildingBase">
+		<defName>LN_RoyalBed</defName>
+		<eType>Bed</eType>
+		<label>Royal bed</label>
+		<thingClass>Building_Bed</thingClass>
+		<texturePath>Things/Building/LN_RoyalBed</texturePath>
+		<iconMat_ForPrisoner>Things/Building/LN_RoyalBed_ForPrisoner</iconMat_ForPrisoner>
+		<altitudeLayer>Waist</altitudeLayer>
+		<maxHealth>200</maxHealth>
+		<size>(2,2)</size>
+		<workToBuild>300</workToBuild>
+		<costList>
+			<li>
+				<thingDef>Metal</thingDef>
+				<count>60</count>
+			</li>
+		</costList>
+		<bed_HealTickInterval>1900</bed_HealTickInterval>
+		<restEffectiveness>1.0</restEffectiveness>
+		<overdraw>true</overdraw>
+		<beauty>Gorgeous</beauty>
+		<surfaceNeeded>Light</surfaceNeeded>
+		<fillPercent>0.4</fillPercent>
+		<pathCost>60</pathCost>
+		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+		<killedLeavings>
+			<li>
+				<thingDef>DebrisSlag</thingDef>
+				<count>2</count>
+			</li>
+		</killedLeavings>
+		<bed_ShowSleeperBody>false</bed_ShowSleeperBody>
+		<staticSunShadowHeight>0.17</staticSunShadowHeight>
+		<castEdgeShadows>true</castEdgeShadows>
+		<designationCategory>Furniture</designationCategory>
+		<passability>PassThroughOnly</passability>
+		<designationHotKey>R</designationHotKey>
+		<description>A luxurious bed fit for the highborn.</description>
+	</ThingDef>
+
+
+	<!-- Blasting charge: a triggered explosive from the BlastingCharges example. -->
+	<ThingDef ParentName="LN_BuildingBase">
+		<defName>LN_BlastingCharge</defName>
+		<eType>BuildingComplex</eType>
+		<label>Blasting charge</label>
+		<thingClass>Building_BlastingCharge</thingClass>
+		<texturePath>Things/Building/LN_BlastingCharge</texturePath>
+		<altitudeLayer>Waist</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<useStandardHealth>true</useStandardHealth>
+		<maxHealth>50</maxHealth>
+		<flammability>1.0</flammability>
+		<selectable>true</selectable>
+		<tickerType>Normal</tickerType>
+		<description>Detonates on command. The blast is strong enough to reduce rock to rubble.</description>
+		<comps>
+			<li>
+				<compClass>CompExplosive</compClass>
+				<explosiveRadius>3.9</explosiveRadius>
+				<explosiveDamageType>Bomb</explosiveDamageType>
+			</li>
+		</comps>
+		<placingDisplayRadius>3.9</placingDisplayRadius>
+		<size>(1,1)</size>
+		<workToBuild>30</workToBuild>
+		<costList>
+			<li>
+				<thingDef>Metal</thingDef>
+				<count>35</count>
+			</li>
+		</costList>
+		<researchPrerequisite>LN_BlastingCharges</researchPrerequisite>
+		<surfaceNeeded>Light</surfaceNeeded>
+		<designationCategory>Security</designationCategory>
+	</ThingDef>
+
+</ThingDefs>

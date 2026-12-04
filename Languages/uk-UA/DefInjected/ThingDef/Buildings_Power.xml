@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/ThingDefs/Buildings_Power.xml -->
+  <PowerConduit.label>Провід енергії</PowerConduit.label>
+  <PowerConduit.description>Набір електричних кабелів для передавання енергії.</PowerConduit.description>
+  <SolarGenerator.label>Сонячний генератор</SolarGenerator.label>
+  <SolarGenerator.description>Виробляє електроенергію з сонячного світла. Не працює в темряві.</SolarGenerator.description>
+  <GeothermalGenerator.label>Геотермальний генератор</GeothermalGenerator.label>
+  <GeothermalGenerator.description>Виробляє електроенергію з геотермальних парових гейзерів. Треба ставити на гейзер.</GeothermalGenerator.description>
+  <Battery.label>Акумулятор</Battery.label>
+  <Battery.description>Зберігає електроенергію, коли є надлишок, і віддає її, коли її бракує. Увага: заряджені акумулятори схильні вибухати від нагрівання чи вологи.</Battery.description>
+</LanguageData>

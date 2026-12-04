@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/ThingDefs/Filth_Various.xml -->
+  <FilthBlood.label>Кров</FilthBlood.label>
+  <FilthDirt.label>Бруд</FilthDirt.label>
+  <FilthSand.label>Пісок</FilthSand.label>
+  <RockRubble.label>Кам’яні уламки</RockRubble.label>
+  <SlagRubble.label>Шлакові уламки</SlagRubble.label>
+  <SandbagRubble.label>Розкидані мішки з піском</SandbagRubble.label>
+</LanguageData>

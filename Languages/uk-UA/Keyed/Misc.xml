@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <GameStartDialog>Ви троє прокидаєтеся у своїх саркофагах тривалого сну від звуку сирен і скреготу розриваного металу. Ви ледве встигаєте дістатися до рятувальних капсул, перш ніж корабель розлітається на шматки.\n\nЧерез деякий час ви приземляєтеся на цьому невідомому прикордонному світі.\n\nКоли уламки розшматованого зорельота падають навколо вас, ви починаєте будувати плани на виживання.</GameStartDialog>
+
+  <Colony>Колонія</Colony>
+  
+  <ChangeLanguageFromMainMenu>Змінити мову можна лише на екрані налаштувань у головному меню.</ChangeLanguageFromMainMenu>
+
+  <AndLower>та</AndLower>
+  <DisabledLower>вимкнено</DisabledLower>
+
+  <CloseButton>Закрити</CloseButton>
+
+
+  <VersionIndicator>Версія {0}</VersionIndicator>
+  <DevelopmentBuildLower>збірка для розробки</DevelopmentBuildLower>
+  <CompiledOn>Скомпільовано {0}</CompiledOn>
+
+	<MeatLabel>М’ясо: {0}</MeatLabel>
+  <MeatDesc>Сира плоть тварини {0}.</MeatDesc>
+
+	<CorpseLabel>Труп: {0}</CorpseLabel>
+	<CorpseDesc>Труп тварини {0}.</CorpseDesc>
+
+
+	<BlueprintLabelExtra> (креслення)</BlueprintLabelExtra>
+  <FrameLabelExtra> (каркас)</FrameLabelExtra>
+  
+  
+  
+</LanguageData>

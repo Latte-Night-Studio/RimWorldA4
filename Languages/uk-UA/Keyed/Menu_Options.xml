@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Audiovisuals>Аудіо та відео</Audiovisuals>
+
+  <GameVolume>Гучність гри</GameVolume>
+
+  <MusicVolume>Гучність музики</MusicVolume>
+
+  <GraphicsQuality>Якість графіки</GraphicsQuality>
+  <GraphicsQualityNormal>Звичайна</GraphicsQualityNormal>
+    <GraphicsQualityGreat>Висока</GraphicsQualityGreat>
+
+  <EdgeScreenScroll>Прокрутка біля краю екрана</EdgeScreenScroll>
+  
+  <CustomCursor>Власний курсор</CustomCursor>
+
+  <ChooseLanguage>Вибір мови</ChooseLanguage>
+
+  <AdaptiveTutor>Адаптивний наставник</AdaptiveTutor>
+
+  <ResetAdaptiveTutor>Скинути адаптивного наставника</ResetAdaptiveTutor>
+
+  <AdaptiveTutorIsReset>Адаптивного наставника скинуто. Тепер він навчатиме вас з нуля.</AdaptiveTutorIsReset>
+
+  <RunInBackground>Працювати у фоні</RunInBackground>
+
+  <DevelopmentMode>Режим розробника</DevelopmentMode>
+
+  <LogDeepProfileData>Записувати дані глибокого профілювання</LogDeepProfileData>
+  
+  <NamesYouWantToSee>Прізвища персонажів «Name in Game» або «Backstory in Game», яких ви хочете бачити:</NamesYouWantToSee>
+
+  <Resolution>Роздільність</Resolution>
+  <Fullscreen>Повноекранний режим</Fullscreen>
+  <CurrentRes>Зараз {0}</CurrentRes>
+
+  <OpenSaveGameDataFolder>Відкрити теку збережень</OpenSaveGameDataFolder>
+  
+  
+  
+</LanguageData>

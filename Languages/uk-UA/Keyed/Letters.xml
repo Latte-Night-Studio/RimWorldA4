@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <JumpToLocation>Перейти до місця</JumpToLocation>
+
+  <RelationsBrokenDown>Відносини з фракцією {0} зіпсувалися. Тепер вона ворожа до вас.</RelationsBrokenDown>
+  <RelationsWarmed>Відносини з фракцією {0} поліпшилися. Тепер вона не ворожа до вас.</RelationsWarmed>
+
+  <RelationsBrokenCapture>Оскільки ви захопили {0}, фракція {1} тепер ваш ворог.</RelationsBrokenCapture>
+
+  <ColonyGoodwill>Прихильність колонії</ColonyGoodwill>
+  <Neutral>Нейтрально</Neutral>
+
+  <ShortCircuitRain>{0} зазнав короткого замикання під дощем і спричинив пожежу.</ShortCircuitRain>
+  <AreaRevealed>Відкрито нову територію.</AreaRevealed>
+
+  <RoofCollapsed>Дах обвалився, бо був надто далеко від опор.</RoofCollapsed>
+  <TheseThingsCrushed>Ці речі було розчавлено:</TheseThingsCrushed>
+  <NothingCrushed>Нічого не розчавлено.</NothingCrushed>
+  
+  <MentalBreakRampage>{0} зазнає нервового зриву й кидається в шаленство.</MentalBreakRampage>
+  <MentalBreakDaze>{0} здається й іде з колонії.</MentalBreakDaze>
+  <MentalBreakLeave>{0} здається й тиняється в заціпенінні.</MentalBreakLeave>
+
+  <RecruitSuccess>{0} успішно вербує {1} (шанс {2}).</RecruitSuccess>
+  <RecruitFail>{0} не може завербувати {1} (шанс {2}).</RecruitFail>
+  
+  
+</LanguageData>

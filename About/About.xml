@@ -4,7 +4,9 @@
 	<author>Latte Night Studio</author>
 	<url>https://github.com/Latte-Night-Studio/RimWorldA4</url>
 	<targetVersion>Alpha 4</targetVersion>
-	<description>A small, ready-to-build foundation mod for RimWorld Alpha 4 (0.4.460).
+	<description>A small, ready-to-build foundation mod for RimWorld Alpha 4 (0.4.460), with a full Ukrainian localization.
 
-Includes a working decorative building, a research project, a placeholder texture, language injection and packaging scripts. Use it as a starting point for your own Alpha 4 mod.</description>
+Includes a working decorative building, research projects, the Royal bed and Blasting charge examples ported from the vanilla sample mods, a placeholder texture, language injection, and packaging scripts. Use it as a starting point for your own Alpha 4 mod.
+
+Ukrainian localization covers the interface, Core defs, and this mod's content. Enable the mod, then pick uk-UA in Options - Language.</description>
 </ModMetaData>

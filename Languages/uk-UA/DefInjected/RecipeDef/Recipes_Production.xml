@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/RecipeDefs/Recipes_Production.xml -->
+  <MakeStoneBlocks.label>Виготовити кам’яні блоки</MakeStoneBlocks.label>
+  <MakeStoneBlocks.description>Розрізає кам’яні уламки на придатні кам’яні блоки.</MakeStoneBlocks.description>
+  <MakeStoneBlocks.jobString>Каменярство.</MakeStoneBlocks.jobString>
+  <MakeWoodPlanks_Hand.label>Виготовити дерев’яні дошки</MakeWoodPlanks_Hand.label>
+  <MakeWoodPlanks_Hand.description>Вручну розпилює 10 колод на 25 дерев’яних дощок. Досить повільно.</MakeWoodPlanks_Hand.description>
+  <MakeWoodPlanks_Hand.jobString>Виготовлення дерев’яних дощок.</MakeWoodPlanks_Hand.jobString>
+  <MakeWoodPlanks_Electric.label>Виготовити дерев’яні дошки</MakeWoodPlanks_Electric.label>
+  <MakeWoodPlanks_Electric.description>Розпилює 10 колод на 25 дерев’яних дощок.</MakeWoodPlanks_Electric.description>
+  <MakeWoodPlanks_Electric.jobString>Виготовлення дерев’яних дощок.</MakeWoodPlanks_Electric.jobString>
+  <ExtractMetalFromSlag.label>Видобути метал зі шлаку</ExtractMetalFromSlag.label>
+  <ExtractMetalFromSlag.description>Використовує тепло й потужні електромагніти, щоб відокремити придатний метал від шлакових уламків.</ExtractMetalFromSlag.description>
+  <ExtractMetalFromSlag.jobString>Видобування металу зі шлаку.</ExtractMetalFromSlag.jobString>
+</LanguageData>

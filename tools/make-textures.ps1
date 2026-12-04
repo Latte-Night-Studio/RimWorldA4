@@ -104,6 +104,58 @@ $g.Dispose()
 $bmp.Save($bannerPath, [System.Drawing.Imaging.ImageFormat]::Png)
 $bmp.Dispose()
 
+# ------------------------------------------------------- blasting charge ----
+$chargePath = Join-Path $TexDir "LN_BlastingCharge.png"
+$bmp = [System.Drawing.Bitmap]::new(128, 128)
+$g = [System.Drawing.Graphics]::FromImage($bmp)
+$g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$g.Clear([System.Drawing.Color]::Transparent)
+
+$chargeBody  = New-Brush "#4A4A42"
+$chargeLight = New-Brush "#6B6B5E"
+$chargeBand  = New-Brush "#8A8A7A"
+$chargeRed   = New-Brush "#C0392B"
+$chargeGlow  = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(70, 220, 60, 40))
+$chargeWarn  = New-Brush "#E0B23A"
+
+$g.FillEllipse($shadow, 16, 112, 96, 10)
+
+# body
+$bodyRect = [System.Drawing.Rectangle]::new(26, 42, 76, 66)
+$g.FillRectangle($chargeBody, $bodyRect)
+$g.DrawRectangle($darkPen, $bodyRect)
+$g.FillRectangle($chargeLight, 26, 42, 76, 10)
+$g.FillRectangle($chargeLight, 28, 52, 4, 54)
+
+# metal bands
+$g.FillRectangle($chargeBand, 26, 62, 76, 5)
+$g.FillRectangle($chargeBand, 26, 92, 76, 5)
+
+# warning triangle
+$warning = @(
+    [System.Drawing.PointF]::new(64, 68),
+    [System.Drawing.PointF]::new(50, 88),
+    [System.Drawing.PointF]::new(78, 88)
+)
+$g.FillPolygon($chargeWarn, $warning)
+$g.DrawPolygon($darkThin, $warning)
+$g.FillRectangle($dark, 62, 74, 4, 8)
+$g.FillRectangle($dark, 62, 84, 4, 2)
+
+# warning light
+$g.FillEllipse($chargeGlow, 48, 18, 32, 32)
+$g.FillEllipse($chargeRed, 56, 26, 16, 16)
+$g.DrawEllipse($darkThin, 56, 26, 16, 16)
+$g.DrawLine($darkThin, 64, 26, 64, 18)
+
+# wires
+$g.DrawBezier($darkThin, 40, 42, 34, 30, 48, 26, 42, 18)
+$g.DrawBezier($darkThin, 88, 42, 94, 30, 80, 26, 86, 18)
+
+$g.Dispose()
+$bmp.Save($chargePath, [System.Drawing.Imaging.ImageFormat]::Png)
+$bmp.Dispose()
+
 # --------------------------------------------------------------- preview ----
 $previewPath = Join-Path $AboutDir "Preview.png"
 $bmp = [System.Drawing.Bitmap]::new(400, 100)
@@ -129,11 +181,12 @@ $subFont   = [System.Drawing.Font]::new("Segoe UI", [single]12, [System.Drawing.
 
 $g.DrawString("Latte Night Starter", $titleFont, $cream, [System.Drawing.PointF]::new(104, 20))
 $g.FillRectangle($gold, 106, 51, 210, 1)
-$g.DrawString("RimWorld Alpha 4 - mod foundation", $subFont, $gold, [System.Drawing.PointF]::new(106, 60))
+$g.DrawString("RimWorld Alpha 4 - Ukrainian edition", $subFont, $gold, [System.Drawing.PointF]::new(106, 60))
 
 $g.Dispose()
 $bmp.Save($previewPath, [System.Drawing.Imaging.ImageFormat]::Png)
 $bmp.Dispose()
 
 Write-Host "Wrote $bannerPath"
+Write-Host "Wrote $chargePath"
 Write-Host "Wrote $previewPath"

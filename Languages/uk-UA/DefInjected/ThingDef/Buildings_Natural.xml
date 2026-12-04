@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/ThingDefs/Buildings_Natural.xml -->
+  <Rock.label>Скеля</Rock.label>
+  <Rock.description>Розділяє та оточує кімнати. Видобудьте, щоб прибрати.</Rock.description>
+  <CollapsedRocks.label>Обвалені скелі</CollapsedRocks.label>
+  <CollapsedRocks.description>Скелі, що обвалилися й уляглися досить щільно, щоб тримати дах.</CollapsedRocks.description>
+  <Mineral.label>Мінерал</Mineral.label>
+  <Mineral.description>Видобудьте його, щоб отримати метал.</Mineral.description>
+  <SteamGeyser.label>Паровий гейзер</SteamGeyser.label>
+  <SteamGeyser.description>Природне джерело пари.</SteamGeyser.description>
+</LanguageData>

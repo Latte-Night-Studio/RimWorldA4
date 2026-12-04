@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!--=========== Main menu ==========-->
+  <NewColony>Нова колонія</NewColony>
+  <BackToGame>Повернутися до гри</BackToGame>
+  <Save>Зберегти</Save>
+  <Load>Завантажити</Load>
+  <Options>Налаштування</Options>
+  <Mods>Моди</Mods>
+  <Credits>Автори</Credits>
+  <QuitToMainMenu>Вийти в головне меню</QuitToMainMenu>
+  <QuitToOS>Вийти з гри</QuitToOS>
+  <FictionPrimer>Путівник фантастикою</FictionPrimer>
+  <LudeonBlog>Блог Ludeon</LudeonBlog>
+  <Forums>Форуми</Forums>
+  <OfficialWiki>Офіційна вікі</OfficialWiki>
+  <TynansTwitter>Twitter Тайнана</TynansTwitter>
+  <TynansDesignBook>Книга дизайну Тайнана</TynansDesignBook>
+
+  <!--=========== Version info ==========-->
+  <BuildNowAvailable>Доступна збірка {0}. Варто її завантажити.</BuildNowAvailable>
+	<BuildUpToDate>У вас актуальна збірка.</BuildUpToDate>
+	<ErrorGettingVersionInfo>Помилка отримання відомостей про версію: {0}</ErrorGettingVersionInfo>
+	<LoadingVersionInfo>Завантаження відомостей про версію...</LoadingVersionInfo>
+
+  <!--=========== Mods screen ==========-->
+  <GetMods>Отримати моди</GetMods>
+  <ConfirmDisableCoreMod>Ви впевнені, що хочете вимкнути основний мод? Гра взагалі не працюватиме, якщо у вас немає іншого мода, який замінює всю основну функціональність.\n\nПам’ятайте, інші моди можуть перевизначати дефи основного мода, використовуючи той самий defName.</ConfirmDisableCoreMod>
+  <Author>Автор</Author>
+  
+
+  <!--=========== Storyteller chooser ==========-->
+  <ChooseAIStoryteller>Виберіть оповідача ШІ</ChooseAIStoryteller>
+  <HowStorytellersWork>Оповідач ШІ створює події — набіги піратів, скидання ресурсів чи напади тварин. Його рішення впливатимуть на історію вашої колонії.</HowStorytellersWork>
+
+  <!--=========== Character chooser ==========-->
+  <CreateCharacters>Створити персонажів</CreateCharacters>
+  <FirstNameDesc>Ім’я персонажа.\n\nПоказується лише в деяких меню.</FirstNameDesc>
+  <ShortIdentifierDesc>Короткий ідентифікатор персонажа.\n\nПоказується постійно. Це може бути ім’я, прізвище або цілком окреме прізвисько.</ShortIdentifierDesc>
+  <LastNameDesc>Прізвище персонажа.\n\nПоказується лише в деяких меню.</LastNameDesc>
+  <Randomize>Випадково</Randomize>
+  <AgeIndicator>вік {0}</AgeIndicator>
+  <Backstory>Біографія</Backstory>
+  <IncapableOf>Не здатний до</IncapableOf>
+  <Traits>Риси</Traits>
+  <TraitsDoNothing>Поки що риси — просто цікаві деталі історії; більшість із них ні на що не впливає. Це зміниться в майбутніх версіях.</TraitsDoNothing>
+  <Skills>Навички</Skills>
+  <NoneLower>немає</NoneLower>
+  <Adulthood>Доросле життя</Adulthood>
+  <Childhood>Дитинство</Childhood>
+  <Male>Чоловіча</Male>
+  <Female>Жіноча</Female>
+  
+  
+  <!--=========== Misc ==========-->
+  <Start>Почати</Start>
+  <Advanced>Додатково</Advanced>
+  <Next>Далі</Next>
+  <Back>Назад</Back>
+  
+  <Gameplay>Гра</Gameplay>
+
+  <ConfirmQuit>Справді вийти? Ви втратите незбережений прогрес.</ConfirmQuit>
+  
+  <EveryoneNeedsValidName>Кожен персонаж повинен мати дійсне ім’я.</EveryoneNeedsValidName>
+
+  <GeneratingWorld>Генерація світу...</GeneratingWorld>
+
+</LanguageData>

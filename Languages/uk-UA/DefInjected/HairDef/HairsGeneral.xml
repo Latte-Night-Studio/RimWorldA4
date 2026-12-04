@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/HairDefs/HairsGeneral.xml -->
+  <Afro.label>Афро</Afro.label>
+  <Bob.label>Каре</Bob.label>
+  <Burgundy.label>Бургунді</Burgundy.label>
+  <Flowy.label>Розпущене</Flowy.label>
+  <Long.label>Довге</Long.label>
+  <Mohawk.label>Ірокез</Mohawk.label>
+  <Mop.label>Патлате</Mop.label>
+  <Pigtails.label>Косички</Pigtails.label>
+  <Shaved.label>Голене</Shaved.label>
+  <Spikes.label>Їжачок</Spikes.label>
+  <Tuft.label>Чубчик</Tuft.label>
+  <Wavy.label>Хвилясте</Wavy.label>
+</LanguageData>

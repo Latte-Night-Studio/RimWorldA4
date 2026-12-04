@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<MessageRaidersLeaving>{0} з фракції {1} ідуть.</MessageRaidersLeaving>
+	<MessageRaidersGivenUpLeaving>{0} з фракції {1} здалися й ідуть.</MessageRaidersGivenUpLeaving>
+
+  <MessageFightersFleeing>{0} з фракції {1} тікають.</MessageFightersFleeing>
+  <MessageFriendlyFightersLeaving>Дружні {0} з фракції {1} ідуть.</MessageFriendlyFightersLeaving>
+
+  <MessageRaidersBeginningAssault>{0} з фракції {1} починають штурм.</MessageRaidersBeginningAssault>
+  <MessageRaidersDetectedEarlyAssault>{0} з фракції {1} виявили вас і почали штурм раніше.</MessageRaidersDetectedEarlyAssault>
+
+
+  <MessageShipHasLeftCommsRange>{0} вийшов за межі зв’язку.</MessageShipHasLeftCommsRange>
+	
+	<MessageNeedBeaconToTradeWithShip>Щоб торгувати з кораблем, потрібен орбітальний торговий маяк.</MessageNeedBeaconToTradeWithShip>
+	
+  <MessageBillComplete>Замовлення виконано: {0}.</MessageBillComplete>
+  
+  <MessageFullyHealed>{0} повністю одужує.</MessageFullyHealed>
+
+  <MessagePrisonerIsEscaping>В’язень {0} тікає.</MessagePrisonerIsEscaping>
+
+  <MessageRecruitSuccess>{0} успішно вербує {1} (шанс {2}).</MessageRecruitSuccess>
+	<MessageRecruitFail>{0} не може завербувати {1} (шанс {2}).</MessageRecruitFail>
+	<MessageRecruitFailBecauseLoyalty>{0} не може завербувати {1} (рівень лояльності в’язня нижчий за поріг).</MessageRecruitFailBecauseLoyalty>
+	
+  <MessageTraderCannotAfford>Торговець не може дозволити собі цю угоду.</MessageTraderCannotAfford>
+  <MessageColonyCannotAfford>Колонія не може дозволити собі цю угоду.</MessageColonyCannotAfford>
+  <MessageColonyNotEnoughSilver>У вас недостатньо срібла, готового до торгівлі.</MessageColonyNotEnoughSilver>
+  <MessageTraderNotEnoughSilver>У торговця недостатньо срібла.</MessageTraderNotEnoughSilver>
+
+  <MessageCriticalAlert>Критичне сповіщення: {0}</MessageCriticalAlert>
+
+  <MessageMustDesignateHarvestableFood>Потрібно позначити достатньо вирощені рослини, що дають їжу.</MessageMustDesignateHarvestableFood>
+  <MessageMustDesignateHarvestableWood>Потрібно позначити достатньо вирощені дерева, що дають деревину.</MessageMustDesignateHarvestableWood>
+  <MessageMustDesignatePlants>Потрібно позначити рослини.</MessageMustDesignatePlants>
+  <MessageMustDesignateHaulable>Потрібно позначити предмети, які можна переносити.</MessageMustDesignateHaulable>
+  
+  
+</LanguageData>

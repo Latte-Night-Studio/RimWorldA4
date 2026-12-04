@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/TerrainDefs/Terrain_Natural.xml -->
+  <Sand.label>Пісок</Sand.label>
+  <Soil.label>Ґрунт</Soil.label>
+  <SoilRich.label>Родючий ґрунт</SoilRich.label>
+  <Gravel.label>Гравій</Gravel.label>
+  <RoughStone.label>Грубий камінь</RoughStone.label>
+</LanguageData>

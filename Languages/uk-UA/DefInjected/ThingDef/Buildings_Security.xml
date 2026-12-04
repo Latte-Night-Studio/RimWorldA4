@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/ThingDefs/Buildings_Security.xml -->
+  <TurretGun.label>Імпровізована турель</TurretGun.label>
+  <TurretGun.description>Слабка імпровізована турель, що автоматично стріляє по ворогах поблизу. Вибухає при пошкодженні.</TurretGun.description>
+  <Sandbags.label>Мішки з піском</Sandbags.label>
+  <Sandbags.description>Укриття від стрілянини.</Sandbags.description>
+</LanguageData>

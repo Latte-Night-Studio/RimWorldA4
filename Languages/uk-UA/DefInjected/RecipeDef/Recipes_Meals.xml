@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/RecipeDefs/Recipes_Meals.xml -->
+  <CookMealSimple.label>Приготувати просту страву</CookMealSimple.label>
+  <CookMealSimple.description>Готує просту страву з одного інгредієнта.</CookMealSimple.description>
+  <CookMealSimple.jobString>Приготування простої страви.</CookMealSimple.jobString>
+  <CookMealFine.label>Приготувати добротну страву</CookMealFine.label>
+  <CookMealFine.description>Готує складнішу страву з поєднання сирого м’яса та сирих рослинних інгредієнтів.</CookMealFine.description>
+  <CookMealFine.jobString>Приготування добротної страви.</CookMealFine.jobString>
+  <CookMealLavish.label>Приготувати розкішну страву</CookMealLavish.label>
+  <CookMealLavish.description>Готує дуже складну страву з поєднання сирого м’яса та сирих рослинних інгредієнтів. Значна частина інгредієнтів марнується.</CookMealLavish.description>
+  <CookMealLavish.jobString>Приготування розкішної страви.</CookMealLavish.jobString>
+</LanguageData>

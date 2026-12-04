@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/ThingDefs/Apparel_Various.xml -->
+  <Apparel_BasicShirt.label>Футболка</Apparel_BasicShirt.label>
+  <Apparel_CollarShirt.label>Сорочка на ґудзиках</Apparel_CollarShirt.label>
+  <Apparel_Duster.label>Пильовик</Apparel_Duster.label>
+  <Apparel_Jacket.label>Куртка</Apparel_Jacket.label>
+  <Apparel_VestPlate.label>Бронежилет</Apparel_VestPlate.label>
+  <Apparel_PowerArmor.label>Силова броня</Apparel_PowerArmor.label>
+  <Apparel_TribalA.label>Племінний одяг</Apparel_TribalA.label>
+</LanguageData>

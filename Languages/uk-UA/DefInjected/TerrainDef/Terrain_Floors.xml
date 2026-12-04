@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/TerrainDefs/Terrain_Floors.xml -->
+  <WoodPlankFloor.label>Дерев’яна підлога</WoodPlankFloor.label>
+  <WoodPlankFloor.description>Підлога з дерев’яних дощок. Робить приміщення затишним і домашнім.</WoodPlankFloor.description>
+  <MetalTile.label>Металева плитка</MetalTile.label>
+  <MetalTile.description>Металева плитка, що надає приміщенню вигляду космічного корабля.</MetalTile.description>
+  <PavedTile.label>Мощена плитка</PavedTile.label>
+  <PavedTile.description>Практична бетонна плитка. Нею швидко ходити, але вона не дуже гарна.</PavedTile.description>
+  <StoneTile.label>Кам’яна плитка</StoneTile.label>
+  <StoneTile.description>Міцна кам’яна плитка, що створює відчуття замку.</StoneTile.description>
+  <CarpetRed.label>Червоний килим</CarpetRed.label>
+  <CarpetRed.description>Пухнастий килим чарівного рожевого відтінку.</CarpetRed.description>
+  <CarpetGreen.label>Зелений килим</CarpetGreen.label>
+  <CarpetGreen.description>Зелений килим, що створює відчуття природи.</CarpetGreen.description>
+  <CarpetBlue.label>Синій килим</CarpetBlue.label>
+  <CarpetBlue.description>Пухнастий килим холодного синього кольору, що пестить ноги.</CarpetBlue.description>
+  <Concrete.label>Бетон</Concrete.label>
+  <Concrete.description>Швидкозастигаючий бетон. По ньому швидко ходити, але він досить потворний. Щоб залити його, потрібно мати змогу викопати ґрунт.</Concrete.description>
+  <SmoothStone.label>Гладкий камінь</SmoothStone.label>
+  <SmoothStone.description>Відшліфований природний камінь. По ньому швидко ходити, і він милує око.</SmoothStone.description>
+  <RoughHewnRock.label>Грубо тесаний камінь</RoughHewnRock.label>
+</LanguageData>

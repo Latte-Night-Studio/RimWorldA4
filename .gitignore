@@ -20,3 +20,6 @@ desktop.ini
 # Game logs
 Output_log.txt
 Player.log
+
+# Working copy of the English source strings (regenerate with tools/build-translation-source.ps1)
+translation-source/

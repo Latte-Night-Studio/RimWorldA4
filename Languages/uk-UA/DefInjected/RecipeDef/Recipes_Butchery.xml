@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Source: Core/Defs/RecipeDefs/Recipes_Butchery.xml -->
+  <ButcherCorpseFlesh.label>Обробити тушу</ButcherCorpseFlesh.label>
+  <ButcherCorpseFlesh.description>Обробляє тушу істоти, щоб отримати м’ясо, придатне для використання.</ButcherCorpseFlesh.description>
+  <ButcherCorpseFlesh.jobString>Оброблення туші.</ButcherCorpseFlesh.jobString>
+  <ButcherCorpseMechanoid.label>Розібрати механоїда</ButcherCorpseMechanoid.label>
+  <ButcherCorpseMechanoid.description>Розбирає загиблого механоїда на складові частини.</ButcherCorpseMechanoid.description>
+  <ButcherCorpseMechanoid.jobString>Розбирання механоїда.</ButcherCorpseMechanoid.jobString>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Research>
+
+	<!--
+		Research from the vanilla BlastingCharges example, renamed with the LN_
+		prefix and wired to the ported LN_BlastingCharge building.
+	-->
+	<ResearchProjectDef>
+		<defName>LN_BlastingCharges</defName>
+		<label>Blasting charges</label>
+		<description>Allows building blasting charges, triggered explosives made to quickly reduce rock to rubble.</description>
+		<totalCost>18000</totalCost>
+		<prerequisites></prerequisites>
+	</ResearchProjectDef>
+
+</Research>
