@@ -8,11 +8,23 @@
 		Sources (shipped with Alpha 4):
 		  Mods/RoyalBed/Defs/ThingDefs/TestModBuildings.xml
 		  Mods/BlastingCharges/Defs/ThingDefs/BlastingCharges.xml
+
+		Alpha 4 resolves Name/ParentName only within a single XML file, so this
+		file needs its own copy of the shared building base.
 	-->
+	<ThingDef Name="LN_ExampleBuildingBase" Abstract="True">
+		<category>Building</category>
+		<soundBulletHit>BulletImpactMetal</soundBulletHit>
+		<selectable>true</selectable>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<surfaceNeeded>Light</surfaceNeeded>
+		<constructionEffect>ConstructMetal</constructionEffect>
+		<repairEffect>Repair</repairEffect>
+	</ThingDef>
 
 
 	<!-- Royal bed: a 2x2 luxury bed from the RoyalBed example. -->
-	<ThingDef ParentName="LN_BuildingBase">
+	<ThingDef ParentName="LN_ExampleBuildingBase">
 		<defName>LN_RoyalBed</defName>
 		<eType>Bed</eType>
 		<label>Royal bed</label>
@@ -54,7 +66,7 @@
 
 
 	<!-- Blasting charge: a triggered explosive from the BlastingCharges example. -->
-	<ThingDef ParentName="LN_BuildingBase">
+	<ThingDef ParentName="LN_ExampleBuildingBase">
 		<defName>LN_BlastingCharge</defName>
 		<eType>BuildingComplex</eType>
 		<label>Blasting charge</label>

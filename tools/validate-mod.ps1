@@ -57,14 +57,19 @@ foreach ($type in $byType.Keys) {
     }
 }
 
-# 2. ParentName resolution within the same def type.
+# 2. ParentName resolution is file-local in Alpha 4.
+# A Name defined in another XML file is NOT visible to this file.
+$namesByFile = @{}
 foreach ($type in $byType.Keys) {
-    $names = @{}
-    foreach ($d in $byType[$type]) { if ($d.Name) { $names[$d.Name] = $true } }
+    foreach ($d in $byType[$type]) {
+        if ($d.Name) { $namesByFile["$($d.File)|$type|$($d.Name)"] = $true }
+    }
+}
+foreach ($type in $byType.Keys) {
     foreach ($d in $byType[$type]) {
         $parent = $d.Node.GetAttribute('ParentName')
-        if ($parent -and -not $names.ContainsKey($parent)) {
-            $errors.Add("UNRESOLVED ParentName: $type/$($d.DefName) -> $parent ($($d.File))")
+        if ($parent -and -not $namesByFile.ContainsKey("$($d.File)|$type|$parent")) {
+            $errors.Add("UNRESOLVED ParentName (must be in the same XML file): $type/$($d.DefName) -> $parent ($($d.File))")
         }
     }
 }

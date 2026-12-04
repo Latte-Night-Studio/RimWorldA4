@@ -148,7 +148,7 @@ powershell -ExecutionPolicy Bypass -File tools/validate-translation.ps1
 powershell -ExecutionPolicy Bypass -File tools/package.ps1
 ```
 
-Результат: `dist/LatteNightStarter-v0.2.0.zip` з папкою `LatteNightStarter/` всередині — саме те, що треба розпакувати в `Mods`.
+Результат: `dist/LatteNightStarter-v0.2.1.zip` з папкою `LatteNightStarter/` всередині — саме те, що треба розпакувати в `Mods`.
 
 Встановити локально:
 

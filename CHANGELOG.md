@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 — 2026-12-04
+
+- Fixed the Royal bed and Blasting charge failing to load with `Failed to find inheritance parent named LN_BuildingBase`.
+- Alpha 4 resolves `Name`/`ParentName` only within a single XML file, so the ported examples now use a file-local base def (`LN_ExampleBuildingBase`).
+- `tools/validate-mod.ps1` now rejects `ParentName` references that point to a different XML file.
+
 ## 0.2.0 — 2026-12-04
 
 - Added a full Ukrainian localization (`Languages/uk-UA`): interface, Core defs, and this mod's content.
