@@ -6,4 +6,6 @@
   <LN_RoyalBed.description>Розкішне ліжко, гідне високонароджених.</LN_RoyalBed.description>
   <LN_BlastingCharge.label>Підривний заряд</LN_BlastingCharge.label>
   <LN_BlastingCharge.description>Підривається за командою. Вибух достатньо потужний, щоб перетворити камінь на уламки.</LN_BlastingCharge.description>
+  <LN_Stairs.label>Багатоповерхові сходи</LN_Stairs.label>
+  <LN_Stairs.description>Справжні сходи між поверхами. Розмістіть їх у будівлі та накажіть колоністам поблизу піднятися чи спуститися. Кожен поверх — окрема карта, яка зберігається разом із колонією.</LN_Stairs.description>
 </LanguageData>

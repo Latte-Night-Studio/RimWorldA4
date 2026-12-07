@@ -4,4 +4,6 @@
   <LN_StudioCraftsmanship.description>Колоністи вчаться шити, фарбувати та вішати декоративну тканину. Відкриває банер студії.</LN_StudioCraftsmanship.description>
   <LN_BlastingCharges.label>Підривні заряди</LN_BlastingCharges.label>
   <LN_BlastingCharges.description>Дозволяє будувати підривні заряди — керовані вибухівки, створені, щоб швидко перетворювати камінь на уламки.</LN_BlastingCharges.description>
+  <LN_MultiStoreyConstruction.label>Багатоповерхове будівництво</LN_MultiStoreyConstruction.label>
+  <LN_MultiStoreyConstruction.description>Колоністи вчаться зводити справжні сходи та несні верхні поверхи. Відкриває багатоповерхові сходи, які ведуть на окремі збережені поверхи.</LN_MultiStoreyConstruction.description>
 </LanguageData>

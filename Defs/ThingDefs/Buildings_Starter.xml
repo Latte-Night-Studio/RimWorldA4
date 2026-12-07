@@ -46,4 +46,38 @@
 		<beauty>NiceTiny</beauty>
 	</ThingDef>
 
+
+	<!--
+		True multi-storey stairs.  The building itself only stores the floor
+		chain and level; the C# component in Assemblies/LatteNightStarter.dll
+		saves and loads one map per storey.
+	-->
+	<ThingDef ParentName="LN_BuildingBase">
+		<defName>LN_Stairs</defName>
+		<eType>BuildingComplex</eType>
+		<label>Multi-storey stairs</label>
+		<thingClass>Building_LN_Stairs</thingClass>
+		<texturePath>Things/Building/LN_Stairs</texturePath>
+		<altitudeLayer>FloorEmplacement</altitudeLayer>
+		<overdraw>false</overdraw>
+		<useStandardHealth>true</useStandardHealth>
+		<maxHealth>180</maxHealth>
+		<flammability>0.4</flammability>
+		<description>Stairs between real storeys. Place them in a building, then order nearby colonists to go up or down. Every storey is a separate map, saved together with the colony.</description>
+		<size>(1,1)</size>
+		<workToBuild>120</workToBuild>
+		<costList>
+			<li>
+				<thingDef>WoodPlank</thingDef>
+				<count>40</count>
+			</li>
+		</costList>
+		<passability>PassThroughOnly</passability>
+		<castEdgeShadows>true</castEdgeShadows>
+		<staticSunShadowHeight>0.15</staticSunShadowHeight>
+		<researchPrerequisite>LN_MultiStoreyConstruction</researchPrerequisite>
+		<designationCategory>Structure</designationCategory>
+		<rotatable>false</rotatable>
+	</ThingDef>
+
 </ThingDefs>

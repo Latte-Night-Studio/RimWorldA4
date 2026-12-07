@@ -51,6 +51,9 @@
 | wall | стіна | |
 | door | двері | |
 | floor | підлога | |
+| storey | поверх | |
+| upper floor | верхній поверх | |
+| stairs | сходи | |
 | terrain | місцевість | |
 | map | карта | |
 | world | світ | |

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LN_StairsGoUp>Піднятися на поверх вище</LN_StairsGoUp>
+  <LN_StairsGoUpDesc>Перенести колоністів поблизу сходів (до 8 клітинок) на поверх вище. Якщо поверху ще немає, він буде створений.</LN_StairsGoUpDesc>
+  <LN_StairsGoDown>Спуститися на поверх нижче</LN_StairsGoDown>
+  <LN_StairsGoDownDesc>Перенести колоністів поблизу сходів (до 8 клітинок) на поверх нижче.</LN_StairsGoDownDesc>
+  <LN_StairsNoPawnsNearby>Поруч немає вільних колоністів.</LN_StairsNoPawnsNearby>
+  <LN_StairsLowerFloorMissing>Нижній поверх не знайдено. Можливо, файл поверху видалено.</LN_StairsLowerFloorMissing>
+  <LN_StairsTravelFailed>Не вдалося перейти на інший поверх.</LN_StairsTravelFailed>
+  <LN_StairsInspectFloor>Поверх: {0}</LN_StairsInspectFloor>
+  <LN_FloorArrived>Ви на поверсі {0}.</LN_FloorArrived>
+</LanguageData>

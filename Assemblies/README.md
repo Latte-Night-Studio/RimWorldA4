@@ -1,14 +1,20 @@
 # Assemblies
 
-Compiled C# libraries go here (`.dll`).
+`LatteNightStarter.dll` contains the multi-storey implementation:
+`Building_LN_Stairs`, `LN_MultiFloorMapComponent` and `LN_MultiFloor`.
 
-Alpha 4 runs on .NET 3.5 / Unity 4. When you add code:
+Build it from the repo root:
 
-1. Create a class library targeting **.NET Framework 3.5**.
-2. Reference the game assemblies from `RimWorldWin_Data\Managed\`:
-   - `Assembly-CSharp.dll`
-   - `UnityEngine.dll`
-3. Build the DLL into this folder.
-4. Point a def at your class, e.g. `<thingClass>MyNamespace.MyBuilding</thingClass>`.
+```powershell
+powershell -ExecutionPolicy Bypass -File tools/build.ps1
+```
 
-This folder is empty on purpose: the demo content uses only built-in game classes.
+Alpha 4 runs on .NET 3.5 / Unity 4, so the script uses
+`C:\Windows\Microsoft.NET\Framework\v3.5\csc.exe` and references:
+
+- `Assembly-CSharp.dll`
+- `UnityEngine.dll`
+
+from `RimWorldWin_Data\Managed\`. The compiled DLL is copied here and is
+included in release packages. Point a def at a custom class with
+`<thingClass>Building_LN_Stairs</thingClass>` (short names work in Alpha 4).

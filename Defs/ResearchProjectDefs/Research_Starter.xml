@@ -10,4 +10,14 @@
 		<prerequisites></prerequisites>
 	</ResearchProjectDef>
 
+
+	<!-- Unlocks the real multi-storey staircase. -->
+	<ResearchProjectDef>
+		<defName>LN_MultiStoreyConstruction</defName>
+		<label>Multi-storey construction</label>
+		<description>Colonists learn to build proper staircases and load-bearing upper floors. Unlocks the multi-storey stairs, which lead to real, separately saved storeys.</description>
+		<totalCost>20000</totalCost>
+		<prerequisites></prerequisites>
+	</ResearchProjectDef>
+
 </Research>

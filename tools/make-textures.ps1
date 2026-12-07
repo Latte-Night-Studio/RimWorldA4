@@ -156,6 +156,108 @@ $g.Dispose()
 $bmp.Save($chargePath, [System.Drawing.Imaging.ImageFormat]::Png)
 $bmp.Dispose()
 
+# ---------------------------------------------------------------- stairs ----
+$stairsPath = Join-Path $TexDir "LN_Stairs.png"
+$bmp = [System.Drawing.Bitmap]::new(128, 128)
+$g = [System.Drawing.Graphics]::FromImage($bmp)
+$g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+$g.Clear([System.Drawing.Color]::Transparent)
+
+$stairDark   = New-Brush "#3A281B"
+$stairWood   = New-Brush "#7A5333"
+$stairLight  = New-Brush "#9A6C43"
+$stairEdge   = New-Brush "#B98A5C"
+$stairShadow = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(45, 0, 0, 0))
+
+$g.FillEllipse($stairShadow, 20, 114, 88, 12)
+
+# side stringers
+$leftRail = @(
+    [System.Drawing.PointF]::new(18, 120),
+    [System.Drawing.PointF]::new(41, 14),
+    [System.Drawing.PointF]::new(50, 14),
+    [System.Drawing.PointF]::new(32, 120)
+)
+$rightRail = @(
+    [System.Drawing.PointF]::new(110, 120),
+    [System.Drawing.PointF]::new(87, 14),
+    [System.Drawing.PointF]::new(78, 14),
+    [System.Drawing.PointF]::new(96, 120)
+)
+$g.FillPolygon($stairDark, $leftRail)
+$g.FillPolygon($stairDark, $rightRail)
+$g.DrawPolygon($darkPen, $leftRail)
+$g.DrawPolygon($darkPen, $rightRail)
+
+# treads, narrowing towards the top
+for ($i = 0; $i -lt 7; $i++) {
+    $half = 44 - ($i * 4)
+    $y = 112 - ($i * 14)
+    $rect = [System.Drawing.Rectangle]::new((64 - $half), ($y - 11), ($half * 2), 12)
+    $brush = if ($i % 2 -eq 0) { $stairWood } else { $stairLight }
+    $g.FillRectangle($brush, $rect)
+    $g.DrawRectangle($darkThin, $rect)
+    $g.FillRectangle($stairEdge, (64 - $half + 2), ($y - 10), ($half * 2 - 4), 2)
+}
+
+$g.Dispose()
+$bmp.Save($stairsPath, [System.Drawing.Imaging.ImageFormat]::Png)
+$bmp.Dispose()
+
+# ------------------------------------------------------- command icons -----
+$cmdDir = Join-Path $Root "Textures\UI\Commands"
+New-Item -ItemType Directory -Path $cmdDir -Force | Out-Null
+
+function New-ArrowIcon([string]$path, [bool]$up, [string]$hex) {
+    $bmp = [System.Drawing.Bitmap]::new(64, 64)
+    $g = [System.Drawing.Graphics]::FromImage($bmp)
+    $g.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::AntiAlias
+    $g.Clear([System.Drawing.Color]::Transparent)
+
+    $back = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(215, 32, 24, 18))
+    $outlinePen = [System.Drawing.Pen]::new([System.Drawing.ColorTranslator]::FromHtml("#1A120C"), 3)
+    $arrowBrush = New-Brush $hex
+    $glow = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(55, 255, 255, 255))
+
+    $g.FillEllipse($glow, 4, 4, 56, 56)
+    $g.FillEllipse($back, 7, 7, 50, 50)
+    $g.DrawEllipse($outlinePen, 7, 7, 50, 50)
+
+    if ($up) {
+        $points = @(
+            [System.Drawing.PointF]::new(32, 13),
+            [System.Drawing.PointF]::new(52, 35),
+            [System.Drawing.PointF]::new(40, 35),
+            [System.Drawing.PointF]::new(40, 51),
+            [System.Drawing.PointF]::new(24, 51),
+            [System.Drawing.PointF]::new(24, 35),
+            [System.Drawing.PointF]::new(12, 35)
+        )
+    } else {
+        $points = @(
+            [System.Drawing.PointF]::new(32, 51),
+            [System.Drawing.PointF]::new(52, 29),
+            [System.Drawing.PointF]::new(40, 29),
+            [System.Drawing.PointF]::new(40, 13),
+            [System.Drawing.PointF]::new(24, 13),
+            [System.Drawing.PointF]::new(24, 29),
+            [System.Drawing.PointF]::new(12, 29)
+        )
+    }
+
+    $g.FillPolygon($arrowBrush, $points)
+    $g.DrawPolygon($outlinePen, $points)
+
+    $g.Dispose()
+    $bmp.Save($path, [System.Drawing.Imaging.ImageFormat]::Png)
+    $bmp.Dispose()
+}
+
+$upPath = Join-Path $cmdDir "LN_StairsUp.png"
+$downPath = Join-Path $cmdDir "LN_StairsDown.png"
+New-ArrowIcon $upPath $true "#8FBF5A"
+New-ArrowIcon $downPath $false "#D8A052"
+
 # --------------------------------------------------------------- preview ----
 $previewPath = Join-Path $AboutDir "Preview.png"
 $bmp = [System.Drawing.Bitmap]::new(400, 100)
@@ -176,12 +278,16 @@ $icon = [System.Drawing.Image]::FromFile($bannerPath)
 $g.DrawImage($icon, [System.Drawing.Rectangle]::new(18, 14, 72, 72))
 $icon.Dispose()
 
+$stairsIcon = [System.Drawing.Image]::FromFile($stairsPath)
+$g.DrawImage($stairsIcon, [System.Drawing.Rectangle]::new(326, 18, 64, 64))
+$stairsIcon.Dispose()
+
 $titleFont = [System.Drawing.Font]::new("Segoe UI Semibold", [single]21, [System.Drawing.FontStyle]::Bold, [System.Drawing.GraphicsUnit]::Pixel)
-$subFont   = [System.Drawing.Font]::new("Segoe UI", [single]12, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)
+$subFont   = [System.Drawing.Font]::new("Segoe UI", [single]11, [System.Drawing.FontStyle]::Regular, [System.Drawing.GraphicsUnit]::Pixel)
 
 $g.DrawString("Latte Night Starter", $titleFont, $cream, [System.Drawing.PointF]::new(104, 20))
 $g.FillRectangle($gold, 106, 51, 210, 1)
-$g.DrawString("RimWorld Alpha 4 - Ukrainian edition", $subFont, $gold, [System.Drawing.PointF]::new(106, 60))
+$g.DrawString("Alpha 4 - Ukrainian multi-storey mod", $subFont, $gold, [System.Drawing.PointF]::new(106, 60))
 
 $g.Dispose()
 $bmp.Save($previewPath, [System.Drawing.Imaging.ImageFormat]::Png)
@@ -189,4 +295,7 @@ $bmp.Dispose()
 
 Write-Host "Wrote $bannerPath"
 Write-Host "Wrote $chargePath"
+Write-Host "Wrote $stairsPath"
+Write-Host "Wrote $upPath"
+Write-Host "Wrote $downPath"
 Write-Host "Wrote $previewPath"

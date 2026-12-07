@@ -6,7 +6,9 @@
 	<targetVersion>Alpha 4</targetVersion>
 	<description>A small, ready-to-build foundation mod for RimWorld Alpha 4 (0.4.460), with a full Ukrainian localization.
 
-Includes a working decorative building, research projects, the Royal bed and Blasting charge examples ported from the vanilla sample mods, a placeholder texture, language injection, and packaging scripts. Use it as a starting point for your own Alpha 4 mod.
+Includes real multi-storey stairs, a decorative building, research projects, the Royal bed and Blasting charge examples ported from the vanilla sample mods, custom textures, language injection, and packaging scripts. Use it as a starting point for your own Alpha 4 mod.
+
+Multi-storey stairs save each storey as a separate map under the colony's save folder, move nearby colonists between levels, and keep the lower floors intact. Only the active storey ticks at a time, just like the rest of Alpha 4. The multi-storey system is experimental; keep backups of important saves.
 
 Ukrainian localization covers the interface, Core defs, and this mod's content. Enable the mod, then pick uk-UA in Options - Language.</description>
 </ModMetaData>

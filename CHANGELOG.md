@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0 — 2026-12-07
+
+- Added **true multi-storey stairs** (`LN_Stairs`). Each storey is a separate map, not a fake floor or terrain overlay. The feature is experimental; keep backups of important saves.
+- Added up/down commands that move every free colonist within 8 cells of the stairs.
+- A new storey is created from the current map: terrain, roofs, walls and doors are kept; furniture, items, plants and pawns stay below.
+- Storeys are saved to `Saves\LN_Floors\<chain>\f<level>.rim` with a `meta.txt` journal and survive save/load and game restarts. A normal save made on an upper storey remembers its chain and level, so loading it restores the correct storey context.
+- Added the **Multi-storey construction** research and Ukrainian/English names, descriptions and command strings.
+- Added the compiled `Assemblies/LatteNightStarter.dll` and `tools/build.ps1`.
+- Added stairs, command icons and an updated `About/Preview.png`.
+
 ## 0.2.1 — 2026-12-04
 
 - Fixed the Royal bed and Blasting charge failing to load with `Failed to find inheritance parent named LN_BuildingBase`.
