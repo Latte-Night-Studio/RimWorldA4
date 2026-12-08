@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1 — 2026-12-08
+
+- Fixed UI text overflow in the research list: shortened the `NutrientResynthesis` label to «Ресинтез поживи» and the mod research label to «Багатоповерховість».
+- Fixed English text in research-complete letters: added explicit `descriptionDiscovered` translations for all Core and mod research projects.
+- Fixed English race names in generated meat labels: added explicit Ukrainian labels and descriptions for human/animal meat and corpses (`MeatDefs.xml`).
+- Fixed English labels on generated blueprint and frame defs: added explicit Ukrainian labels and frame descriptions for every Core and mod buildable (`GeneratedBuildables.xml`).
+- `tools/build-translation-source.ps1` now emits `descriptionDiscovered` keys automatically; the translation validator checks the new generated-def files.
+
 ## 0.3.0 — 2026-12-07
 
 - Added **true multi-storey stairs** (`LN_Stairs`). Each storey is a separate map, not a fake floor or terrain overlay. The feature is experimental; keep backups of important saves.

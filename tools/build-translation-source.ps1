@@ -86,6 +86,7 @@ foreach ($type in $fieldMap.Keys) {
             if (-not $defNameNode) { continue }
             $defName = $defNameNode.InnerText
 
+            $fieldValues = @{}
             foreach ($field in $fieldMap[$type]) {
                 $value = $null
                 $current = $def
@@ -98,6 +99,7 @@ foreach ($type in $fieldMap.Keys) {
                 }
 
                 if ($null -ne $value -and $value.Trim() -ne "") {
+                    $fieldValues[$field] = $value
                     $key = "$defName.$field"
                     if (-not $seen.ContainsKey($key)) {
                         $seen[$key] = $true
@@ -106,6 +108,21 @@ foreach ($type in $fieldMap.Keys) {
                         $root.AppendChild($el) | Out-Null
                         $count++
                     }
+                }
+            }
+
+            # Alpha 4 copies description into descriptionDiscovered in
+            # ResearchProjectDef.PostLoad, before language injection.  The
+            # research-complete letter reads descriptionDiscovered, so it needs
+            # its own translatable key even when the XML does not define one.
+            if ($type -eq "ResearchProjectDef" -and $fieldValues.ContainsKey("description") -and -not $fieldValues.ContainsKey("descriptionDiscovered")) {
+                $key = "$defName.descriptionDiscovered"
+                if (-not $seen.ContainsKey($key)) {
+                    $seen[$key] = $true
+                    $el = $outDoc.CreateElement($key)
+                    $el.InnerText = $fieldValues["description"]
+                    $root.AppendChild($el) | Out-Null
+                    $count++
                 }
             }
         }

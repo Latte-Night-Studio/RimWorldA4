@@ -132,6 +132,8 @@ if (Test-Path $keyedDir) {
 # Mod's own defs are not part of translation-source; validate them separately.
 $ownFiles = @(
     "DefInjected\ThingDef\LN_ThingDefs.xml",
+    "DefInjected\ThingDef\GeneratedBuildables.xml",
+    "DefInjected\ThingDef\MeatDefs.xml",
     "DefInjected\ResearchProjectDef\LN_Research.xml"
 )
 foreach ($own in $ownFiles) {
